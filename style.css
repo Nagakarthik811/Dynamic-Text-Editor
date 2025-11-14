@@ -1,0 +1,116 @@
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: black;
+}
+.image{
+    border-radius: 50%;
+    margin-left:130px;
+    margin-top: 80px;
+    width: 20vw;
+}
+.more-info{
+    color:white;
+    font-size: 30px;
+    padding-left: 10px;
+}
+.ch{
+color:black;
+font-weight: bolder;
+font-size: 40px;
+}
+span{
+    color:#8e6acc;
+}
+.about{
+    color:black;
+    font-size: 40px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 30px;
+}
+.swiper-button-next,.swiper-button-prev{
+    color:black; 
+    font-weight: bolder;
+}
+.swiper-slide{
+    color:black;
+}
+.toolbar{
+    background-color: whitesmoke;
+    border-radius: 10px;
+}
+.left-container {
+    width: 40vw;
+    height: 100vh;
+}
+
+.swiper {
+    width: 40vw;
+    height: 100vh;
+    /* border-color: white; */
+}
+
+.swiper-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.toolbar {
+    display: flex;
+    gap: 10px;
+    margin-left: 20px;
+    padding:10px;
+    flex-direction: column;
+}
+.heading{
+    padding-top:10px;
+    font-weight: bold;
+}
+button{
+    background-color:rgb(46, 87, 120) ;
+    color:white;
+    border-radius: 8px;
+    height: 60px;
+    font-size: 25px;
+}
+label{
+    color:rgb(0, 32, 58);
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.frame {
+    width: 40vw;
+    height: 90vh;
+    /* background-image: radial-gradient(#fff8db, #fae38c); */
+    background-image: radial-gradient(white,rgb(46, 87, 120));
+    border: 10px solid white;
+    position: relative;
+    overflow: hidden;
+    padding: 10px;
+    
+}
+
+.editable {
+    position: absolute;
+    padding: 5px;
+    min-width: 60px;
+    min-height: 30px;
+    cursor: move;
+    border: 1px dashed #333;
+}
+
+
+.resize-handle {
+    width: 12px;
+    height: 12px;
+    /* background: #222; */
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    cursor: se-resize;
+}
+
